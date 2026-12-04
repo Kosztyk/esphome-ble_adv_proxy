@@ -1,0 +1,13 @@
+19 host tests passed (including 24 generated valid/corrupted packet pairs)
+Python schema syntax: PASS (not full ESPHome configuration validation)
+Actual captured RW.LIGHT commands: 41 matched existing Python decoder.
+4,000 generated commands + 4,000 bad CRC mutations: PASS.
+
+Validation boundaries:
+- Host compilation of actual external-component C++ against ESPHome/ESP-IDF mocks, not target compilation.
+- Checked real ESPHome 2026.10.0 GAP handler registration and callback dispatch,
+  native API service signatures, local external component path resolution, and
+  ESP-IDF v5.5.6 raw advertising / scan response / completion definitions.
+- No ESPHome, ESP-IDF Xtensa toolchain or Docker runtime is installed in this session.
+- No ESP32 firmware compiled, uploaded, or executed. No HA or robot state changed.
+- Actual lamp response, physical RF timing, and concurrent Braava Jet GATT behaviour remain untested.

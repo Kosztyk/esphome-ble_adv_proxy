@@ -1,0 +1,21 @@
+# Merge into existing ESP32 configuration; not a complete board YAML.
+external_components:
+  - source: github://Kosztyk/esphome-ble_adv_proxy
+    components: [ble_adv_proxy]
+    refresh: 0s
+
+api:
+  custom_services: true
+  homeassistant_services: true
+  # Retain existing encryption and all other API configuration.
+
+ble_adv_proxy:
+  use_max_tx_power: true
+  rw_light:
+    enabled: true
+    scan_response_name: "RWBCLIGHT"
+    advertising_interval: 30ms
+    command_duration: 750ms
+    pairing_duration: 2000ms
+    continuous_advertising: true
+    advertise_only_on_request: true
